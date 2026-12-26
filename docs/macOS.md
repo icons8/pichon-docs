@@ -17,7 +17,7 @@ page_nav:
         content: System requirements
         url: '/sysreq'
 ---
-This is an article on how to use our **desktop app Pichon on macOS**. You might be a completely new user or an experienced one – it's still a good idea to check this tutorial out, since Pichon has a lot to offer. If you're in a rush, We also have [a shorter article](https://intercom.help/icons8-7fb7577e8170/en/articles/6337308-how-to-use-pichon-for-macos) on the use of the app.
+This is an article on how to use our **desktop app Pichon on macOS**. You might be a completely new user or an experienced one – it's still a good idea to check this tutorial out, since Pichon has a lot to offer. If you're in a rush, We also have [a shorter article](https://chat.icons8.com/hc/icons8-support/articles/6337308-how-to-use-pichon-for-macos) on the use of the app.
 
 ## Installation
 
@@ -127,6 +127,6 @@ You can organize images by adding them to different folders. Folders can be expo
 
 There are both free and paid assets in Pichon. Professional users prefer SVG format that provides unlimited scaling and editing. In order to download this format you need one of our subscription plans, you can check them out [here](https://icons8.com/pricing).
 
-You can also download and use icons, illustrations and photos without purchasing them if you add attribution. More info on how to do this [in our Universal Multimedia License Agreement](https://intercom.help/icons8-7fb7577e8170/en/articles/5534926-universal-multimedia-license-agreement-for-icons8).
+You can also download and use icons, illustrations and photos without purchasing them if you add attribution. More info on how to do this [in our Universal Multimedia License Agreement](https://chat.icons8.com/hc/icons8-support/articles/5534926-universal-multimedia-license-agreement-for-icons8).
 
 Don’t forget to add a link if you’re using our free icons.
